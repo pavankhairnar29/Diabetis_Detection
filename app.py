@@ -24,7 +24,7 @@ BloodPressure = st.number_input("BloodPressure", min_value=0, step=1)
 SkinThickness1 = st.number_input("SkinThickness", min_value=0, step=1)
 Insulin = st.number_input("Insulin", min_value=0, step=1)
 BMI = st.number_input("BMI", min_value=0.0, format="%.4f")
-DiabetesPedigreeFunction = st.number_input("DiabetesPedigreeFunction", min_value=0.0, format="%.4f"))
+DiabetesPedigreeFunction = st.number_input("DiabetesPedigreeFunction", min_value=0.0, format="%.4f")
 Age = st.number_input("Age", min_value=0, step=1)
 
 
