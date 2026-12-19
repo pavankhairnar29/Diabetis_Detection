@@ -21,7 +21,7 @@ st.write("Enter the feature values below to predict the diagnosis.")
 Pregnancies = st.number_input("Pregnancies", min_value=0, step=1)
 Glucose = st.number_input("Glucose", min_value=0, step=1)
 BloodPressure = st.number_input("BloodPressure", min_value=0, step=1)
-SkinThickness1 = st.number_input("SkinThickness", min_value=0, step=1)
+SkinThickness = st.number_input("SkinThickness", min_value=0, step=1)
 Insulin = st.number_input("Insulin", min_value=0, step=1)
 BMI = st.number_input("BMI", min_value=0.0, format="%.4f")
 DiabetesPedigreeFunction = st.number_input("DiabetesPedigreeFunction", min_value=0.0, format="%.4f")
@@ -34,6 +34,7 @@ if st.button("Predict Diagnosis"):
         Pregnancies,
         Glucose,
         BloodPressure,
+        SkinThickness,
         Insulin,
         BMI,
         DiabetesPedigreeFunction,
